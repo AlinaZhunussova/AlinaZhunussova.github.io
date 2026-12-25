@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Learning with multiple representations"
-date: 2026-25-12
+date: 2026-12-25
 categories: learning
 --- 
 As usually happens to me in December, when we come back home for the New Year’s holidays, I got sick. I had promised myself to get a flu shot this year to prevent exactly this, but it turned out to be more complicated than I expected. I wanted to get vaccinated as a university employee, but for some reason the doctors only work in the middle of the working day, which made things harder, since I don’t always feel super well after a shot. Anyway, I will definitely do it next year to try to break the cycle of getting sick every December.
