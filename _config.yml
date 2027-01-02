@@ -14,6 +14,7 @@ plugins:
 # These point to pages in your repo. Add/remove as you like.
 header_pages:
   - about.md
+  - media.html
 # --- Social / repo links shown in the footer (optional) ---
 minima:
   social_links:
